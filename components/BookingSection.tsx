@@ -113,7 +113,7 @@ export default function BookingSection() {
                   onChange={handleChange}
                   required
                   className="w-full rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-600"
-                  placeholder="+91 9876543210"
+                  placeholder="+91 9596523404"
                 />
               </Field>
 

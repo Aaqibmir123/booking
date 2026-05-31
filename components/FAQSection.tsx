@@ -78,7 +78,7 @@ export default function FAQSection() {
           <h3 className="text-2xl font-bold mb-2">Did not find your answer?</h3>
           <p className="mb-4">Our team is here to help. Contact us anytime.</p>
           <a
-            href="https://wa.me/919876543210"
+            href="https://wa.me/919596523404"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block px-6 py-2 bg-white text-blue-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"

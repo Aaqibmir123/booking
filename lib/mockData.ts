@@ -326,8 +326,8 @@ export const faqs = [
 ];
 
 export const contactInfo = {
-  phone: '+91 98765 43210',
-  whatsapp: '+91 98765 43210',
+  phone: '+91 95965 23404',
+  whatsapp: '+91 95965 23404',
   email: 'info@kupwarastay.com',
   address: 'Kupwara Valley, District Kupwara, Jammu & Kashmir 193222',
   website: 'www.kupwarastay.com',
